@@ -4,6 +4,7 @@ import { BrowserRouter } from "react-router-dom";
 import Navbar from "./components/layout/Navbar";
 import Footer from "./components/layout/Footer";
 import Home from "./pages/Home/home";
+import Careers from "./pages/Careers";
 
 function App() {
   return (
@@ -21,6 +22,7 @@ function App() {
       >
         <Navbar />
         <Home />
+        <Careers />
         <Footer />
       </div>
     </BrowserRouter>
