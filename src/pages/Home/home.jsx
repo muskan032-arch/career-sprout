@@ -20,13 +20,6 @@ import {
   Search,
 } from "lucide-react";
 
-const COLORS = {
-  green: "#27845A",
-  navy: "#192B3F",
-  sage: "#DDEFE4",
-  violet: "#6D5CE8",
-  warmWhite: "#FAFAF5",
-};
 
 const categories = [
   {
