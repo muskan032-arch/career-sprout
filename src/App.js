@@ -1,31 +1,80 @@
 
-import { BrowserRouter } from "react-router-dom";
+import { Routes, Route } from "react-router-dom";
 
 import Navbar from "./components/layout/Navbar";
 import Footer from "./components/layout/Footer";
 import Home from "./pages/Home/home";
 import Careers from "./pages/Careers";
+import CareerDetails from "./pages/CareerDetails";
+import Roadmap from "./pages/Roadmap";
+import Login from "./pages/Login";
 
 function App() {
   return (
-    <BrowserRouter>
-      <div
-        className="
-          min-h-screen
-          bg-white
-          text-slate-900
-          transition-colors duration-300
+    <div className="min-h-screen bg-white text-slate-900 transition-colors duration-300 dark:bg-slate-950 dark:text-white">
+      <Routes>
+        <Route
+          path="/"
+          element={
+            <>
+              <Navbar />
+              <Home />
+              <Footer />
+            </>
+          }
+        />
 
-          dark:bg-slate-950
-          dark:text-white
-        "
-      >
-        <Navbar />
-        <Home />
-        <Careers />
-        <Footer />
-      </div>
-    </BrowserRouter>
+        <Route
+          path="/careers"
+          element={
+            <>
+              <Navbar />
+              <Careers />
+              <Footer />
+            </>
+          }
+        />
+
+        <Route
+          path="/careers/:slug"
+          element={
+            <>
+              <Navbar />
+              <CareerDetails />
+              <Footer />
+            </>
+          }
+        />
+
+        <Route
+          path="/careers/:slug/roadmap"
+          element={
+            <>
+              <Navbar />
+              <Roadmap />
+              <Footer />
+            </>
+          }
+        />
+
+        <Route path="/login" element={<Login />} />
+
+        <Route
+          path="*"
+          element={
+            <div className="p-10 text-center">
+              <h1 className="text-3xl font-bold">404 - Page Not Found</h1>
+              <a
+                href="/"
+                className="mt-4 inline-block text-indigo-600 underline"
+              >
+                Back to Home
+              </a>
+            </div>
+          }
+        />
+      </Routes>
+    </div>
   );
 }
 

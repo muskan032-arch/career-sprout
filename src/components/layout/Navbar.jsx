@@ -152,7 +152,7 @@ function Navbar() {
             {/* LOGIN */}
 
             <Link
-              to="/login"
+              to="/Login"
               className="
                 text-sm font-semibold
                 text-slate-700
@@ -171,7 +171,7 @@ function Navbar() {
             {/* GET STARTED */}
 
             <Link
-              to="/register"
+              to="/Login"
               className="
                 rounded-xl
                 bg-indigo-600
