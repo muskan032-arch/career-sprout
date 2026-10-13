@@ -19,9 +19,7 @@ import {
   Plane,
   BookOpen,
   Compass,
-  Clock3,
   Sparkles,
-  Laptop,
 } from "lucide-react";
 
 import { careers, careerCategories, careerLevels } from "../data/careers";

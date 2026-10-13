@@ -18,8 +18,6 @@ import {
   ShieldCheck,
   GraduationCap,
   Search,
-  Menu,
-  X,
 } from "lucide-react";
 
 const COLORS = {
@@ -181,7 +179,6 @@ function CareerSproutAI() {
   const [interest, setInterest] = useState("technology");
   const [question, setQuestion] = useState("");
   const [answer, setAnswer] = useState("");
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const selectedCareer =
     interestOptions.find((item) => item.value === interest) ||
