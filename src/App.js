@@ -3,12 +3,13 @@ import { Routes, Route } from "react-router-dom";
 
 import Navbar from "./components/layout/Navbar";
 import Footer from "./components/layout/Footer";
-import Home from "./pages/Home/home";
+import Home from "./pages/Home";
 import Careers from "./pages/Careers";
 import CareerDetails from "./pages/CareerDetails";
 import Roadmap from "./pages/Roadmap";
 import Login from "./pages/Login";
-
+import Assessment from "./pages/assessment";
+import Chat from "./pages/Chat";
 function App() {
   return (
     <div className="min-h-screen bg-white text-slate-900 transition-colors duration-300 dark:bg-slate-950 dark:text-white">
@@ -59,6 +60,29 @@ function App() {
 
         <Route path="/login" element={<Login />} />
 
+        
+        <Route
+          path="/assessment"
+          element={
+            <>
+              <Navbar />
+              <Assessment />
+              <Footer />
+            </>
+          }
+        />
+        <Route
+          path="/chat"
+          element={
+            <>
+            
+              <Chat />
+              
+            </>
+          }
+        />
+
+        {/* 404 Not Found */} 
         <Route
           path="*"
           element={

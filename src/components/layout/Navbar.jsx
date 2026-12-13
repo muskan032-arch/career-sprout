@@ -13,6 +13,7 @@ function Navbar() {
     { name: "Home", path: "/" },
     { name: "Careers", path: "/careers" },
     { name: "Resources", path: "/resources" },
+    { name: "Assessment", path: "/assessment" },
     { name: "About", path: "/about" },
   ];
 

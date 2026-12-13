@@ -1,6 +1,5 @@
-
-export const careers = [
-  // ==========================================
+const baseCareers = [
+    // ==========================================
   // TECHNOLOGY & IT
   // ==========================================
   {
@@ -539,6 +538,342 @@ export const careers = [
   },
 ];
 
+const careerProfiles = {
+  "frontend-developer": {
+    subcategory: "Software Development",
+    interests: ["technology", "creative"],
+    assessmentSkills: ["technical", "creativity", "problem_solving"],
+  },
+  "backend-developer": {
+    subcategory: "Software Development",
+    interests: ["technology"],
+    assessmentSkills: ["technical", "problem_solving", "analytical"],
+  },
+  "full-stack-developer": {
+    subcategory: "Software Development",
+    interests: ["technology", "creative"],
+    assessmentSkills: ["technical", "problem_solving", "analytical"],
+  },
+  "software-engineer": {
+    subcategory: "Software Development",
+    interests: ["technology"],
+    assessmentSkills: ["technical", "problem_solving", "analytical"],
+  },
+  "mobile-app-developer": {
+    subcategory: "Mobile Development",
+    interests: ["technology", "creative"],
+    assessmentSkills: ["technical", "creativity", "problem_solving"],
+  },
+  "qa-test-engineer": {
+    subcategory: "Quality Engineering",
+    interests: ["technology", "data"],
+    assessmentSkills: ["technical", "analytical", "problem_solving"],
+  },
+  "cybersecurity-analyst": {
+    subcategory: "Cybersecurity",
+    interests: ["technology"],
+    assessmentSkills: ["technical", "analytical", "problem_solving"],
+  },
+  "cloud-engineer": {
+    subcategory: "Cloud & Infrastructure",
+    interests: ["technology", "engineering"],
+    assessmentSkills: ["technical", "problem_solving", "analytical"],
+  },
+  "data-analyst": {
+    subcategory: "Data Analytics",
+    interests: ["data", "business"],
+    assessmentSkills: ["analytical", "technical", "problem_solving"],
+  },
+  "data-scientist": {
+    subcategory: "Data Science",
+    interests: ["data", "ai"],
+    assessmentSkills: ["analytical", "technical", "research"],
+  },
+  "machine-learning-engineer": {
+    subcategory: "Artificial Intelligence",
+    interests: ["ai", "data", "technology"],
+    assessmentSkills: ["technical", "analytical", "problem_solving", "research"],
+  },
+
+  "doctor": {
+    subcategory: "Medicine",
+    interests: ["healthcare", "research"],
+    assessmentSkills: ["problem_solving", "communication", "research"],
+  },
+  "nurse": {
+    subcategory: "Patient Care",
+    interests: ["healthcare"],
+    assessmentSkills: ["communication", "teamwork", "organization"],
+  },
+  "pharmacist": {
+    subcategory: "Pharmacy",
+    interests: ["healthcare", "research"],
+    assessmentSkills: ["analytical", "organization", "communication"],
+  },
+  "physiotherapist": {
+    subcategory: "Rehabilitation",
+    interests: ["healthcare"],
+    assessmentSkills: ["communication", "problem_solving", "teamwork"],
+  },
+  "medical-lab-technologist": {
+    subcategory: "Medical Diagnostics",
+    interests: ["healthcare", "research"],
+    assessmentSkills: ["analytical", "technical", "organization"],
+  },
+  "nutritionist": {
+    subcategory: "Nutrition Science",
+    interests: ["healthcare", "research"],
+    assessmentSkills: ["communication", "research", "analytical"],
+  },
+
+  "business-analyst": {
+    subcategory: "Business Analysis",
+    interests: ["business", "data"],
+    assessmentSkills: ["analytical", "communication", "problem_solving"],
+  },
+  "marketing-specialist": {
+    subcategory: "Marketing",
+    interests: ["business", "creative"],
+    assessmentSkills: ["creativity", "communication", "analytical"],
+  },
+  "human-resources-specialist": {
+    subcategory: "Human Resources",
+    interests: ["business"],
+    assessmentSkills: ["communication", "teamwork", "organization"],
+  },
+  "accountant": {
+    subcategory: "Accounting",
+    interests: ["business", "data"],
+    assessmentSkills: ["analytical", "organization", "technical"],
+  },
+  "financial-analyst": {
+    subcategory: "Financial Analysis",
+    interests: ["business", "data"],
+    assessmentSkills: ["analytical", "technical", "research"],
+  },
+  "entrepreneur": {
+    subcategory: "Entrepreneurship",
+    interests: ["business", "creative"],
+    assessmentSkills: ["leadership", "problem_solving", "communication"],
+  },
+
+  "ui-ux-designer": {
+    subcategory: "Product & Experience Design",
+    interests: ["creative", "technology"],
+    assessmentSkills: ["creativity", "research", "problem_solving"],
+  },
+  "graphic-designer": {
+    subcategory: "Visual Design",
+    interests: ["creative"],
+    assessmentSkills: ["creativity", "technical"],
+  },
+  "animator": {
+    subcategory: "Animation & Motion Design",
+    interests: ["creative", "technology"],
+    assessmentSkills: ["creativity", "technical"],
+  },
+  "content-writer": {
+    subcategory: "Content & Copywriting",
+    interests: ["creative", "education"],
+    assessmentSkills: ["creativity", "communication", "research"],
+  },
+  "photographer": {
+    subcategory: "Photography",
+    interests: ["creative"],
+    assessmentSkills: ["creativity", "technical"],
+  },
+  "journalist": {
+    subcategory: "Journalism & Media",
+    interests: ["creative", "education"],
+    assessmentSkills: ["communication", "research", "analytical"],
+  },
+
+  "teacher": {
+    subcategory: "Teaching",
+    interests: ["education"],
+    assessmentSkills: ["communication", "organization", "leadership"],
+  },
+  "professor": {
+    subcategory: "Higher Education",
+    interests: ["education", "research"],
+    assessmentSkills: ["research", "communication", "leadership"],
+  },
+  "research-assistant": {
+    subcategory: "Academic Research",
+    interests: ["education", "data"],
+    assessmentSkills: ["research", "analytical", "technical"],
+  },
+  "educational-counselor": {
+    subcategory: "Student Guidance",
+    interests: ["education"],
+    assessmentSkills: ["communication", "teamwork", "organization"],
+  },
+
+  "civil-engineer": {
+    subcategory: "Civil & Structural Engineering",
+    interests: ["engineering"],
+    assessmentSkills: ["technical", "analytical", "problem_solving"],
+  },
+  "mechanical-engineer": {
+    subcategory: "Mechanical Engineering",
+    interests: ["engineering"],
+    assessmentSkills: ["technical", "analytical", "problem_solving"],
+  },
+  "electrical-engineer": {
+    subcategory: "Electrical Engineering",
+    interests: ["engineering", "technology"],
+    assessmentSkills: ["technical", "analytical", "problem_solving"],
+  },
+  "architect": {
+    subcategory: "Architecture & Planning",
+    interests: ["engineering", "creative"],
+    assessmentSkills: ["creativity", "technical", "problem_solving"],
+  },
+  "environmental-engineer": {
+    subcategory: "Environmental Engineering",
+    interests: ["engineering", "healthcare"],
+    assessmentSkills: ["research", "analytical", "problem_solving"],
+  },
+
+  "lawyer": {
+    subcategory: "Legal Practice",
+    interests: ["public_service", "business"],
+    assessmentSkills: ["communication", "research", "analytical"],
+  },
+  "legal-assistant": {
+    subcategory: "Legal Support",
+    interests: ["public_service"],
+    assessmentSkills: ["research", "organization", "communication"],
+  },
+  "civil-services-officer": {
+    subcategory: "Government Administration",
+    interests: ["public_service", "education"],
+    assessmentSkills: ["leadership", "communication", "research", "analytical"],
+  },
+  "social-worker": {
+    subcategory: "Community & Social Services",
+    interests: ["public_service", "healthcare"],
+    assessmentSkills: ["communication", "teamwork", "organization"],
+  },
+
+  "chef": {
+    subcategory: "Culinary Arts",
+    interests: ["hospitality", "creative"],
+    assessmentSkills: ["creativity", "organization", "teamwork"],
+  },
+  "hotel-manager": {
+    subcategory: "Hotel Operations",
+    interests: ["hospitality", "business"],
+    assessmentSkills: ["leadership", "communication", "organization"],
+  },
+  "travel-consultant": {
+    subcategory: "Travel & Tourism",
+    interests: ["hospitality", "business"],
+    assessmentSkills: ["communication", "organization", "teamwork"],
+  },
+  "event-planner": {
+    subcategory: "Event Management",
+    interests: ["hospitality", "business", "creative"],
+    assessmentSkills: ["organization", "communication", "leadership"],
+  },
+};
+
+const categoryProfiles = {
+  "Technology & IT": {
+    workStyles: ["independent", "team", "hybrid"],
+    careerGoals: ["growth", "salary", "flexibility"],
+  },
+  "Data & Analytics": {
+    workStyles: ["independent", "team", "hybrid"],
+    careerGoals: ["growth", "salary", "security"],
+  },
+  "AI & Machine Learning": {
+    workStyles: ["independent", "team", "hybrid"],
+    careerGoals: ["growth", "salary", "creativity"],
+  },
+  "Healthcare & Life Sciences": {
+    workStyles: ["team", "independent"],
+    careerGoals: ["impact", "security", "growth"],
+  },
+  "Business & Management": {
+    workStyles: ["team", "leadership", "hybrid"],
+    careerGoals: ["salary", "growth", "entrepreneurship"],
+  },
+  "Arts, Design & Media": {
+    workStyles: ["independent", "team", "flexible"],
+    careerGoals: ["creativity", "flexibility", "growth"],
+  },
+  "Education & Research": {
+    workStyles: ["independent", "team"],
+    careerGoals: ["impact", "growth", "security"],
+  },
+  "Engineering & Infrastructure": {
+    workStyles: ["independent", "team", "hybrid"],
+    careerGoals: ["growth", "salary", "impact"],
+  },
+  "Law & Public Service": {
+    workStyles: ["independent", "team", "leadership"],
+    careerGoals: ["impact", "security", "growth"],
+  },
+  "Hospitality & Travel": {
+    workStyles: ["team", "leadership", "flexible"],
+    careerGoals: ["growth", "creativity", "entrepreneurship"],
+  },
+};
+
+const regulatedCareerSlugs = [
+  "doctor",
+  "nurse",
+  "pharmacist",
+  "physiotherapist",
+  "architect",
+  "lawyer",
+];
+
+export const careers = baseCareers.map((career) => {
+  const profile = careerProfiles[career.slug] || {};
+  const categoryProfile = categoryProfiles[career.category] || {};
+
+  return {
+    ...career,
+
+    subcategory: profile.subcategory || "General",
+
+    interests: profile.interests || [],
+
+    assessmentSkills: profile.assessmentSkills || [],
+
+    workStyles: categoryProfile.workStyles || [],
+
+    careerGoals: categoryProfile.careerGoals || [],
+
+    keySkills: [...career.skills],
+
+    education: {
+      guidance: regulatedCareerSlugs.includes(career.slug)
+        ? "Professional qualifications, registration or licensing may be required. Check the applicable rules in your country."
+        : "Requirements vary by employer and specialization. Relevant education, practical skills and experience can help.",
+      regulated: regulatedCareerSlugs.includes(career.slug),
+      commonDegrees: [],
+      alternativeRoutes: [],
+    },
+
+    relatedCareers: [],
+  };
+});
+console.log("Total careers:", careers.length);
+
+console.log(
+  "Incomplete career profiles:",
+  careers.filter(
+    (career) =>
+      !career.subcategory ||
+      !career.interests?.length ||
+      !career.assessmentSkills?.length ||
+      !career.workStyles?.length ||
+      !career.careerGoals?.length
+  ).map((career) => career.title)
+);
 export const careerCategories = [
   "All",
   "Technology & IT",
@@ -559,3 +894,21 @@ export const careerLevels = [
   "Intermediate",
   "Advanced",
 ];
+console.log("Total careers:", careers.length);
+
+console.log(
+  "Missing profiles:",
+  careers.filter(
+    (career) =>
+      !career.subcategory ||
+      career.interests.length === 0 ||
+      career.assessmentSkills.length === 0 ||
+      career.workStyles.length === 0 ||
+      career.careerGoals.length === 0
+  )
+);
+
+console.log(
+  "Career database sample:",
+  careers[0]
+);
