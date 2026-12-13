@@ -7,7 +7,6 @@ import {
   Send,
   Mic,
   Volume2,
-  Square,
   Plus,
   Sparkles,
   Compass,
