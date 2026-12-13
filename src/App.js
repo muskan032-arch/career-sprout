@@ -10,6 +10,8 @@ import Roadmap from "./pages/Roadmap";
 import Login from "./pages/Login";
 import Assessment from "./pages/assessment";
 import Chat from "./pages/Chat";
+import Resources from "./pages/Resources";
+import About from "./pages/About";
 function App() {
   return (
     <div className="min-h-screen bg-white text-slate-900 transition-colors duration-300 dark:bg-slate-950 dark:text-white">
@@ -60,7 +62,14 @@ function App() {
 
         <Route path="/login" element={<Login />} />
 
-        
+        <Route path="/resources" element={
+          <>
+            <Navbar />
+            <Resources />
+            <Footer />
+          </>
+        } />
+
         <Route
           path="/assessment"
           element={
@@ -75,9 +84,19 @@ function App() {
           path="/chat"
           element={
             <>
-            
+              <Navbar />
               <Chat />
               
+            </>
+          }
+        />
+        <Route
+          path="/about"
+          element={
+            <>
+              <Navbar />
+              <About />
+              <Footer />
             </>
           }
         />

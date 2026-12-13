@@ -5,6 +5,7 @@ import { BrowserRouter } from "react-router-dom";
 import App from "./App";
 import "./index.css";
 import { ThemeProvider } from "./context/ThemeContext";
+import ScrollToTop from "./components/common/ScrollToTop";
 const root = ReactDOM.createRoot(
   document.getElementById("root")
 );
@@ -12,6 +13,7 @@ const root = ReactDOM.createRoot(
 root.render(
     <ThemeProvider>
       <BrowserRouter>
+        <ScrollToTop />
         <App />
       </BrowserRouter>
     </ThemeProvider>
